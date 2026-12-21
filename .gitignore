@@ -1,0 +1,23 @@
+# 依赖与构建产物
+target/
+*.class
+*.jar
+*.war
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# Node
+node_modules/
+dist/
+.pnpm-store/
+
+# 本地环境与敏感配置
+.env
+application-local.yml
+application-dev.yml
+*.local
